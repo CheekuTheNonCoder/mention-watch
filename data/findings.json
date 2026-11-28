@@ -3998,5 +3998,15 @@
     "sentiment": "Neutral",
     "summary": "The snippet is a BBB page encouraging consumers to report and review scams, providing navigation options for both consumers and businesses.",
     "foundAt": "2026-11-28T00:47:50.940Z"
+  },
+  {
+    "id": "Afora::https://afora.in/pages/about",
+    "brand": "Afora",
+    "platform": "afora.in",
+    "url": "https://afora.in/pages/about",
+    "type": "Mention",
+    "sentiment": "Positive",
+    "summary": "Afora is a commerce‑enablement platform that helps D2C brands improve product discovery and reach customers while they retain brand ownership and fulfillment responsibilities.",
+    "foundAt": "2026-11-28T23:03:19.563Z"
   }
 ]
