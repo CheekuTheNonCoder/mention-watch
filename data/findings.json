@@ -4008,5 +4008,25 @@
     "sentiment": "Positive",
     "summary": "Afora is a commerce‑enablement platform that helps D2C brands improve product discovery and reach customers while they retain brand ownership and fulfillment responsibilities.",
     "foundAt": "2026-11-28T23:03:19.563Z"
+  },
+  {
+    "id": "ZOP::https://ca.trustpilot.com/review/brandzook.com",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://ca.trustpilot.com/review/brandzook.com",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "Several reviewers accuse Brandzook of being a fraud and scam, claiming they lost money and received no or substandard goods.",
+    "foundAt": "2026-11-29T04:20:07.332Z"
+  },
+  {
+    "id": "ZOP::https://www.trustpilot.com/review/gosopy.com",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/gosopy.com",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "Multiple reviewers allege fraud and non‑delivery of purchased gift cards, labeling the site as a scam.",
+    "foundAt": "2026-11-29T04:20:08.410Z"
   }
 ]
