@@ -4028,5 +4028,65 @@
     "sentiment": "Negative",
     "summary": "Multiple reviewers allege fraud and non‑delivery of purchased gift cards, labeling the site as a scam.",
     "foundAt": "2026-11-29T04:20:08.410Z"
+  },
+  {
+    "id": "ZOP::https://gridinsoft.com/online-virus-scanner/url/zop-in",
+    "brand": "ZOP",
+    "platform": "gridinsoft.com",
+    "url": "https://gridinsoft.com/online-virus-scanner/url/zop-in",
+    "type": "Review",
+    "sentiment": "Positive",
+    "summary": "The analysis finds Zop.in generally legitimate with mixed public reviews but a solid trust score and strong technical signals.",
+    "foundAt": "2026-12-03T14:01:44.140Z"
+  },
+  {
+    "id": "ZOP::https://ca.trustpilot.com/review/zopsoft.com",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://ca.trustpilot.com/review/zopsoft.com",
+    "type": "Review",
+    "sentiment": "Positive",
+    "summary": "A customer praises Zopsoft for delivering their website and app at a good price, with smooth email communication, no issues, and recommends them to others.",
+    "foundAt": "2026-12-03T14:01:45.374Z"
+  },
+  {
+    "id": "Afora::https://www.scamadviser.com/check-website-old/afori.com",
+    "brand": "Afora",
+    "platform": "scamadviser.com",
+    "url": "https://www.scamadviser.com/check-website-old/afori.com",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "The report lists afori.com’s contact information and warns that the site appears to be a scam, urging users to verify and seek assistance.",
+    "foundAt": "2026-12-03T14:01:53.519Z"
+  },
+  {
+    "id": "Afora::https://www.scam-detector.com/validator/wafora-com-review",
+    "brand": "Afora",
+    "platform": "scam-detector.com",
+    "url": "https://www.scam-detector.com/validator/wafora-com-review",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "The Scam Detector gives wafora.com a low trust score and labels it as potentially risky or a scam.",
+    "foundAt": "2026-12-03T14:01:54.577Z"
+  },
+  {
+    "id": "Afora::https://www.youtube.com/watch?v=956PFE-l6hU",
+    "brand": "Afora",
+    "platform": "youtube.com",
+    "url": "https://www.youtube.com/watch?v=956PFE-l6hU",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "The author warns that Avora London appears to be a deceptive site, with poor product quality, missing orders, and unresponsive customer service.",
+    "foundAt": "2026-12-03T14:01:55.820Z"
+  },
+  {
+    "id": "Afora::https://nz.trustpilot.com/review/afora.shop",
+    "brand": "Afora",
+    "platform": "Trustpilot",
+    "url": "https://nz.trustpilot.com/review/afora.shop",
+    "type": "Review",
+    "sentiment": "Negative",
+    "summary": "Afora has a low TrustScore of 2.5/5 on Trustpilot, with most reviews being 1‑star and only a few positive comments.",
+    "foundAt": "2026-12-03T14:01:57.026Z"
   }
 ]
