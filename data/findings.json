@@ -4088,5 +4088,15 @@
     "sentiment": "Negative",
     "summary": "Afora has a low TrustScore of 2.5/5 on Trustpilot, with most reviews being 1‑star and only a few positive comments.",
     "foundAt": "2026-12-03T14:01:57.026Z"
+  },
+  {
+    "id": "ZOP::https://malwaretips.com/blogs/zopday-com",
+    "brand": "ZOP",
+    "platform": "malwaretips.com",
+    "url": "https://malwaretips.com/blogs/zopday-com",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "The snippet accuses Zopday.com of delivering counterfeit or no goods, ignoring refund requests, and stealing customers' personal and payment information for fraudulent use.",
+    "foundAt": "2026-12-04T09:21:19.158Z"
   }
 ]
