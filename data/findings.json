@@ -4098,5 +4098,15 @@
     "sentiment": "Negative",
     "summary": "The snippet accuses Zopday.com of delivering counterfeit or no goods, ignoring refund requests, and stealing customers' personal and payment information for fraudulent use.",
     "foundAt": "2026-12-04T09:21:19.158Z"
+  },
+  {
+    "id": "Afora::https://www.youtube.com/watch?v=lrCAZMlY8MU",
+    "brand": "Afora",
+    "platform": "youtube.com",
+    "url": "https://www.youtube.com/watch?v=lrCAZMlY8MU",
+    "type": "Review",
+    "sentiment": "Neutral",
+    "summary": "The review notes that Fora Travel isn’t clearly fraudulent but has mixed feedback, including commission split concerns, hidden fees, and slow support alongside generally positive user experiences.",
+    "foundAt": "2026-12-06T14:48:44.661Z"
   }
 ]
