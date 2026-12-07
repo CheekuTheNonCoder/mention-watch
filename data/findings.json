@@ -4108,5 +4108,25 @@
     "sentiment": "Neutral",
     "summary": "The review notes that Fora Travel isn’t clearly fraudulent but has mixed feedback, including commission split concerns, hidden fees, and slow support alongside generally positive user experiences.",
     "foundAt": "2026-12-06T14:48:44.661Z"
+  },
+  {
+    "id": "ZOP::https://www.scam-detector.com/validator/zoop-gg-review",
+    "brand": "ZOP",
+    "platform": "scam-detector.com",
+    "url": "https://www.scam-detector.com/validator/zoop-gg-review",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "Scam Detector rates zoop.gg as a questionable, high-risk site with a low trust score of 42.7, advising caution.",
+    "foundAt": "2026-12-07T17:45:15.680Z"
+  },
+  {
+    "id": "ZOP::https://www.scamadviser.com/check-website-old/zop.in",
+    "brand": "ZOP",
+    "platform": "scamadviser.com",
+    "url": "https://www.scamadviser.com/check-website-old/zop.in",
+    "type": "Mention",
+    "sentiment": "Neutral",
+    "summary": "Scamadviser rates zop.in as very likely safe with a good trust score and traffic, but notes hidden WHOIS details and several negative reviews.",
+    "foundAt": "2026-12-07T17:45:17.094Z"
   }
 ]
