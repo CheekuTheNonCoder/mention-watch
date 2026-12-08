@@ -4128,5 +4128,15 @@
     "sentiment": "Neutral",
     "summary": "Scamadviser rates zop.in as very likely safe with a good trust score and traffic, but notes hidden WHOIS details and several negative reviews.",
     "foundAt": "2026-12-07T17:45:17.094Z"
+  },
+  {
+    "id": "ZOP::https://www.trustpilot.com/review/www.tenalpspublishing.com",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/www.tenalpspublishing.com",
+    "type": "Complaint",
+    "sentiment": "Negative",
+    "summary": "Several reviewers claim the company scammed them, threatened court action and published their business details without permission.",
+    "foundAt": "2026-12-08T17:21:34.951Z"
   }
 ]
