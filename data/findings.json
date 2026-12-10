@@ -4138,5 +4138,15 @@
     "sentiment": "Negative",
     "summary": "Several reviewers claim the company scammed them, threatened court action and published their business details without permission.",
     "foundAt": "2026-12-08T17:21:34.951Z"
+  },
+  {
+    "id": "Afora::https://www.scamadviser.com/check-website/afora.eu",
+    "brand": "Afora",
+    "platform": "scamadviser.com",
+    "url": "https://www.scamadviser.com/check-website/afora.eu",
+    "type": "Review",
+    "sentiment": "Positive",
+    "summary": "The analysis notes a valid SSL and low traffic rank but concludes that afora.eu appears legitimate and safe for visitors.",
+    "foundAt": "2026-12-10T11:52:35.938Z"
   }
 ]
