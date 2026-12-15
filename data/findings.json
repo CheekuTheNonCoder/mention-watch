@@ -4148,5 +4148,15 @@
     "sentiment": "Positive",
     "summary": "The analysis notes a valid SSL and low traffic rank but concludes that afora.eu appears legitimate and safe for visitors.",
     "foundAt": "2026-12-10T11:52:35.938Z"
+  },
+  {
+    "id": "ZOP::https://www.trustpilot.com/review/www.zop.in?page=2",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://www.trustpilot.com/review/www.zop.in?page=2",
+    "type": "Complaint",
+    "sentiment": "Negative",
+    "summary": "Several users claim ZOP is a fraudulent e‑commerce platform that delivers damaged or non‑working items, fails to ship orders, and offers poor customer support.",
+    "foundAt": "2026-12-15T17:23:01.573Z"
   }
 ]
