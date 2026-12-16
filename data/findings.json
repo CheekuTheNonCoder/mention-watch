@@ -4168,5 +4168,15 @@
     "sentiment": "Neutral",
     "summary": "The article evaluates Avera Paris’s birthstone necklace, describing its copper core with silver plating and crystal stones, noting mixed customer feedback, variable trust scores, and potential delivery and quality issues, suggesting cautious consideration.",
     "foundAt": "2026-12-16T08:12:46.107Z"
+  },
+  {
+    "id": "ZOP::https://zop-by-shiprocket.pissedconsumer.com/reviews/RT-P.html",
+    "brand": "ZOP",
+    "platform": "zop-by-shiprocket.pissedconsumer.com",
+    "url": "https://zop-by-shiprocket.pissedconsumer.com/reviews/RT-P.html",
+    "type": "Complaint",
+    "sentiment": "Negative",
+    "summary": "The reviewer received faulty earbuds, experienced order delays and non‑delivery, and reports no response from Zop for refunds or exchanges, calling the company a fraud.",
+    "foundAt": "2026-12-16T20:31:08.510Z"
   }
 ]
