@@ -4158,5 +4158,15 @@
     "sentiment": "Negative",
     "summary": "Several users claim ZOP is a fraudulent e‑commerce platform that delivers damaged or non‑working items, fails to ship orders, and offers poor customer support.",
     "foundAt": "2026-12-15T17:23:01.573Z"
+  },
+  {
+    "id": "Afora::https://www.youtube.com/watch?v=QnyduFL2KgY",
+    "brand": "Afora",
+    "platform": "youtube.com",
+    "url": "https://www.youtube.com/watch?v=QnyduFL2KgY",
+    "type": "Review",
+    "sentiment": "Neutral",
+    "summary": "The article evaluates Avera Paris’s birthstone necklace, describing its copper core with silver plating and crystal stones, noting mixed customer feedback, variable trust scores, and potential delivery and quality issues, suggesting cautious consideration.",
+    "foundAt": "2026-12-16T08:12:46.107Z"
   }
 ]
