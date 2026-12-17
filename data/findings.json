@@ -4178,5 +4178,25 @@
     "sentiment": "Negative",
     "summary": "The reviewer received faulty earbuds, experienced order delays and non‑delivery, and reports no response from Zop for refunds or exchanges, calling the company a fraud.",
     "foundAt": "2026-12-16T20:31:08.510Z"
+  },
+  {
+    "id": "ZOP::https://www.instagram.com/reel/DKv8qEAyGl0",
+    "brand": "ZOP",
+    "platform": "Instagram",
+    "url": "https://www.instagram.com/reel/DKv8qEAyGl0",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "Users allege that zop.in is a fraudulent site that takes payments without delivering any products.",
+    "foundAt": "2026-12-17T03:45:24.557Z"
+  },
+  {
+    "id": "Afora::https://www.scamadviser.com/check-website/affora.com",
+    "brand": "Afora",
+    "platform": "scamadviser.com",
+    "url": "https://www.scamadviser.com/check-website/affora.com",
+    "type": "Review",
+    "sentiment": "Positive",
+    "summary": "Scamadviser considers affora.com legitimate and safe, noting its age and SSL but also a low traffic rank and hidden WHOIS details.",
+    "foundAt": "2026-12-17T03:45:26.293Z"
   }
 ]
