@@ -4208,5 +4208,25 @@
     "sentiment": "Negative",
     "summary": "The page shows mixed customer feedback, including a complaint about an unfulfilled order and missing return address, alongside a few positive comments.",
     "foundAt": "2026-12-17T12:00:05.817Z"
+  },
+  {
+    "id": "Afora::https://afora.online",
+    "brand": "Afora",
+    "platform": "afora.online",
+    "url": "https://afora.online",
+    "type": "Mention",
+    "sentiment": "Neutral",
+    "summary": "The snippet outlines Afora's official online store, listing products, announcements, and blog posts about their camping gear and media features.",
+    "foundAt": "2026-12-17T17:44:53.922Z"
+  },
+  {
+    "id": "Afora::https://www.afora.co",
+    "brand": "Afora",
+    "platform": "afora.co",
+    "url": "https://www.afora.co",
+    "type": "Mention",
+    "sentiment": "Positive",
+    "summary": "Afora.co describes itself as a technology startup studio that turns innovative ideas into digital web and mobile solutions for finance and real estate, emphasizing progress through responsible tech use.",
+    "foundAt": "2026-12-17T17:44:54.846Z"
   }
 ]
