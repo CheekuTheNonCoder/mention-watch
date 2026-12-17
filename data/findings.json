@@ -4198,5 +4198,15 @@
     "sentiment": "Positive",
     "summary": "Scamadviser considers affora.com legitimate and safe, noting its age and SSL but also a low traffic rank and hidden WHOIS details.",
     "foundAt": "2026-12-17T03:45:26.293Z"
+  },
+  {
+    "id": "Afora::https://ca.trustpilot.com/review/afora.shop",
+    "brand": "Afora",
+    "platform": "Trustpilot",
+    "url": "https://ca.trustpilot.com/review/afora.shop",
+    "type": "Review",
+    "sentiment": "Negative",
+    "summary": "The page shows mixed customer feedback, including a complaint about an unfulfilled order and missing return address, alongside a few positive comments.",
+    "foundAt": "2026-12-17T12:00:05.817Z"
   }
 ]
