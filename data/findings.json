@@ -4228,5 +4228,15 @@
     "sentiment": "Positive",
     "summary": "Afora.co describes itself as a technology startup studio that turns innovative ideas into digital web and mobile solutions for finance and real estate, emphasizing progress through responsible tech use.",
     "foundAt": "2026-12-17T17:44:54.846Z"
+  },
+  {
+    "id": "ZOP::https://ie.trustpilot.com/review/www.zop.in?page=2",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://ie.trustpilot.com/review/www.zop.in?page=2",
+    "type": "Complaint",
+    "sentiment": "Negative",
+    "summary": "Customers allege fraudulent practices, non‑delivery, poor service, and defective products with no refunds or support from ZOP.",
+    "foundAt": "2026-12-20T16:27:28.729Z"
   }
 ]
