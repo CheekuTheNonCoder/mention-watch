@@ -4248,5 +4248,15 @@
     "sentiment": "Negative",
     "summary": "Customers report fraud, misleading pricing, poor product quality, and unfulfilled refunds from ZOP.",
     "foundAt": "2026-12-21T13:42:55.157Z"
+  },
+  {
+    "id": "ZOP::https://au.trustpilot.com/review/www.zop.in?page=3",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://au.trustpilot.com/review/www.zop.in?page=3",
+    "type": "Scam claim",
+    "sentiment": "Negative",
+    "summary": "The user alleges ZOP is a scam, criticizing repeated undelivered order statuses and long delays, though they eventually received their order after contacting support.",
+    "foundAt": "2026-12-21T23:53:29.153Z"
   }
 ]
