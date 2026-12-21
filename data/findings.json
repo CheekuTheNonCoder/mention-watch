@@ -4238,5 +4238,15 @@
     "sentiment": "Negative",
     "summary": "Customers allege fraudulent practices, non‑delivery, poor service, and defective products with no refunds or support from ZOP.",
     "foundAt": "2026-12-20T16:27:28.729Z"
+  },
+  {
+    "id": "ZOP::https://ca.trustpilot.com/review/www.zop.in",
+    "brand": "ZOP",
+    "platform": "Trustpilot",
+    "url": "https://ca.trustpilot.com/review/www.zop.in",
+    "type": "Complaint",
+    "sentiment": "Negative",
+    "summary": "Customers report fraud, misleading pricing, poor product quality, and unfulfilled refunds from ZOP.",
+    "foundAt": "2026-12-21T13:42:55.157Z"
   }
 ]
