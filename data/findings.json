@@ -4268,5 +4268,25 @@
     "sentiment": "Negative",
     "summary": "Customers allege Zop is a fraudulent site that takes money but never delivers purchased products.",
     "foundAt": "2026-12-22T22:35:18.597Z"
+  },
+  {
+    "id": "Afora::https://opengovco.com/business/20261667074",
+    "brand": "Afora",
+    "platform": "opengovco.com",
+    "url": "https://opengovco.com/business/20261667074",
+    "type": "Mention",
+    "sentiment": "Neutral",
+    "summary": "Afora LLC is a Colorado DLLC formed on June 1, 2026, based at 4966 Juniper Lane in Vail, currently in good standing with ZenBusiness as its registered agent.",
+    "foundAt": "2026-12-25T03:42:12.555Z"
+  },
+  {
+    "id": "Afora::https://www.cbinsights.com/company/afora",
+    "brand": "Afora",
+    "platform": "cbinsights.com",
+    "url": "https://www.cbinsights.com/company/afora",
+    "type": "Mention",
+    "sentiment": "Neutral",
+    "summary": "Afora provides an alternative to dental insurance with two plan options and is headquartered at 1196 Lexington Avenue in New York.",
+    "foundAt": "2026-12-25T03:42:13.266Z"
   }
 ]
